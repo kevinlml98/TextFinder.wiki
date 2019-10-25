@@ -1,0 +1,3 @@
+# # Descripción
+Text Finder es una aplicación de escritorio que se encarga de proporcionar los documentos donde se encuentra una frase o palabra que desee buscar.
+Inicialmente la aplicación indexa las palabras que contiene los documentos ingresados. Luego permite realizar una búsqueda de una serie de palabras; estas palabras pueden trabajarse individualmente o por conjunto. Después, muestra los resultados y permite abrir el documento que contenga el resultado.
