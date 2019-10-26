@@ -1,0 +1,1 @@
+![Imagen de las iteraciones](https://github.com/kevinlml98/TextFinder/blob/master/Pasos.png)
