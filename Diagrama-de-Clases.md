@@ -1,0 +1,1 @@
+![Imagen .png del diagrama de clases](https://github.com/kevinlml98/TextFinder/blob/master/Diagrama%20de%20clases.png)
